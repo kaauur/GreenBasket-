@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GreenBasket</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="../assets/icon-48.png" alt="GreenBasket logo">
+      <h1>GreenBasket</h1>
+    </header>
+    
+    <div class="current-score">
+      <h2>Current Product</h2>
+      <div id="current-product-info">Visit a product page to see its Eco Score</div>
+    </div>
+    
+    <div class="alternatives">
+      <h2>Greener Alternatives</h2>
+      <div id="alternatives-list">No alternatives found yet</div>
+    </div>
+    
+    <div class="stats">
+      <h2>Your Impact</h2>
+      <div class="stat-item">
+        <div class="stat-value" id="carbon-saved">0 kg</div>
+        <div class="stat-label">CO₂ saved</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" id="waste-reduced">0 g</div>
+        <div class="stat-label">Waste reduced</div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
